@@ -23,7 +23,7 @@
   'use strict';
 
   // The paid-plan start date, written as on /pricing. Filled by hand: see above.
-  const START_DATE = '[start date: Weekday, Month D, YYYY]';
+  const START_DATE = 'Tuesday, December 15, 2026';
 
   const path = window.location.pathname.replace(/\/+$/, '') || '/';
   if (path === '/pricing') return;
